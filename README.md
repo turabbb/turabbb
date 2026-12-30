@@ -8,7 +8,7 @@
 
 I'm an AI / ML engineer in Lahore, Pakistan. I fine-tune and evaluate models, build RAG pipelines and multi-agent systems, and ship the Python, Node.js and Next.js backends that keep them running in production.
 
-- **Now:** building enterprise AI on Azure for a US-based client at Devsinc
+- **Now:** building enterprise AI on Azure at Devsinc
 - **Open to:** remote contracts and projects in AI, automation and full-stack work
 - **Highlight:** shipped a Qwen2.5 RAG system with about 35% better retrieval relevance
 
